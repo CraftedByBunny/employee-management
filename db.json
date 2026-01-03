@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@test.com",
+      "password": "1234",
+      "role": "Admin"
+    },
+    {
+      "id": "2",
+      "email": "manager@test.com",
+      "password": "1234",
+      "role": "Manager"
+    },
+    {
+      "id": "3",
+      "email": "emp@test.com",
+      "password": "1234",
+      "role": "Employee"
+    }
+  ],
+  "employees": [
+    {
+      "id": "1",
+      "name": "John",
+      "email": "john@test.com",
+      "role": "Employee",
+      "department": "IT"
+    },
+    {
+      "id": "539b",
+      "name": "Ganesh",
+      "email": "ganesh@gmail.com",
+      "role": "software tester",
+      "department": "software developer"
+    },
+    {
+      "id": "2687",
+      "name": "bunny",
+      "email": "test@gmail.com",
+      "role": "software engineer",
+      "department": "software developer"
+    },
+    {
+      "id": "dd49",
+      "name": "bunny naidu",
+      "email": "test3@gmail.com",
+      "role": "software engineer",
+      "department": "software developer"
+    }
+  ]
+}

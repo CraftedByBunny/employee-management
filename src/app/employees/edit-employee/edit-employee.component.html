@@ -1,0 +1,71 @@
+<div class="container mt-3 col-md-6">
+  <h3>Edit Employee</h3>
+
+  <form [formGroup]="employeeForm">
+
+    <!-- NAME -->
+    <input
+      class="form-control mb-1"
+      placeholder="Name"
+      formControlName="name">
+
+    <div class="text-danger"
+      *ngIf="(employeeForm.get('name')?.touched || submitted) &&
+             employeeForm.get('name')?.errors?.['required']">
+      Name is required
+    </div>
+
+    <!-- EMAIL -->
+    <input
+      class="form-control mb-1"
+      placeholder="Email"
+      formControlName="email">
+
+    <div class="text-danger"
+      *ngIf="(employeeForm.get('email')?.touched || submitted) &&
+             employeeForm.get('email')?.errors?.['required']">
+      Email is required
+    </div>
+
+    <div class="text-danger"
+      *ngIf="(employeeForm.get('email')?.touched || submitted) &&
+            (employeeForm.get('email')?.errors?.['email'] ||
+             employeeForm.get('email')?.errors?.['pattern'])">
+      Enter a valid email address
+    </div>
+
+    <!-- ROLE -->
+    <input
+      class="form-control mb-1"
+      placeholder="Role"
+      formControlName="role">
+
+    <div class="text-danger"
+      *ngIf="(employeeForm.get('role')?.touched || submitted) &&
+             employeeForm.get('role')?.errors?.['required']">
+      Role is required
+    </div>
+
+    <!-- DEPARTMENT -->
+    <input
+      class="form-control mb-2"
+      placeholder="Department"
+      formControlName="department">
+
+    <div class="text-danger"
+      *ngIf="(employeeForm.get('department')?.touched || submitted) &&
+             employeeForm.get('department')?.errors?.['required']">
+      Department is required
+    </div>
+
+    <div class="d-flex mt-3 float-end">
+      <button class="btn btn-success me-2" [disabled]="employeeForm.invalid" (click)="update()">
+        Update
+      </button>
+
+      <button class="btn btn-outlet" (click)="onCancel()">Cancel</button>
+    </div>
+    
+
+  </form>
+</div>

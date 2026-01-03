@@ -1,0 +1,36 @@
+<button routerLink="/employees/add" class="btn btn-primary mb-2 float-end">
+  Add Employee
+</button>
+
+<div class="w-100 table-container table-responsive">
+    <table class="table rounded-2">
+  <thead class="table-light">
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Role</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let emp of employees">
+       <td>{{ emp.name }}</td>
+    <td>{{ emp.email }}</td>
+    <td>{{ emp.role }}</td>
+    <td>
+      
+      <!-- editIcon -->
+      <i
+    class="fa-solid fa-pen-to-square text-primary me-3"
+    style="cursor: pointer; font-size: 18px;"
+    [routerLink]="['/employees/edit', emp.id]">
+  </i>
+
+       <!-- deleteIcon -->
+      <i class="fa-regular fa-trash-can text-danger" 
+      style="cursor: pointer" (click)="deleteEmployee(emp.id)"></i>
+    </td>  
+  </tr>
+  </tbody>
+</table>
+</div>
